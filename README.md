@@ -43,6 +43,12 @@ An enterprise-grade network simulation built using **Cisco Packet Tracer**. This
 | Laptop3 | `192.168.2.3` | `255.255.255.0` | `192.168.2.1` | Switch1 (Fa0/3) |
 
 ---
+🧪 Verification & TestingTo ensure the network is functioning correctly, use the following CLI commands inside the routers or end devices:
+| Verification Task | Command | Expected Outcome |
+| :--- | :--- | :--- |
+| Check EIGRP Neighbors | show ip eigrp neighbors | Lists active adjacent router neighbor IPs and interfaces. |
+| View Routing Table | show ip route | Displays dynamically learned routes marked with code D (EIGRP). |
+| Connectivity Test (Ping) | ping 192.168.2.3 (from Laptop0) | Successful data transmission with 0% packet loss. |
 
 ## ⚙️ Core Configuration Commands Guide
 
@@ -58,4 +64,4 @@ interface FastEthernet0/1
 ip address 192.168.1.1 255.255.255.0
 no shutdown
 exit
-
+--
